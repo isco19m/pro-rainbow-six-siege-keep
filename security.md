@@ -151,7 +151,7 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Rainbow Six Siege · Updated 2027-01-01 · Shared under the MIT License*
+*Rainbow Six Siege · Updated 2027-01-02 · Shared under the MIT License*
 
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*
